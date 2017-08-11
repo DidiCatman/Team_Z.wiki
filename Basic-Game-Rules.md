@@ -1,3 +1,5 @@
+[Zones](https://github.com/DidiCatman/Team_Z/wiki/Zones)
+
 [Line of sight](https://github.com/DidiCatman/Team_Z/wiki/Line-Of-Sight)
 
 [Movement](https://github.com/DidiCatman/Team_Z/wiki/Movement)
