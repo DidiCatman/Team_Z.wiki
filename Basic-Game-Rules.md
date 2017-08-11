@@ -1,19 +1,19 @@
-Line of sight
+[Line of sight](https://github.com/DidiCatman/Team_Z/wiki/Line-Of-Sight)
 
-Movement
+[Movement](https://github.com/DidiCatman/Team_Z/wiki/Movement)
 
-Equipment
+[Equipment](https://github.com/DidiCatman/Team_Z/wiki/Equipment)
 
-Noise
+[Noise](https://github.com/DidiCatman/Team_Z/wiki/Noise)
 
-Experience, danger level, and skills
+[Experience, danger level, and skills](https://github.com/DidiCatman/Team_Z/wiki/Experience, danger level, and skills)
 
-Inventory
+[Inventory](https://github.com/DidiCatman/Team_Z/wiki/Inventory)
 
-Zombies
+[Zombies](https://github.com/DidiCatman/Team_Z/wiki/Zombies)
 
-Player phase
+[Player phase](https://github.com/DidiCatman/Team_Z/wiki/Player-Phase)
 
-Zombies phase
+[Zombies phase](https://github.com/DidiCatman/Team_Z/wiki/Zombies-Phase)
 
-Combat
+[Combat](https://github.com/DidiCatman/Team_Z/wiki/Combat)
