@@ -1,5 +1,7 @@
 The Game is played in game rounds. All rounds have a player phase (Each player can spend 3 actions) followed by a zombies phase (zombies get activated and spend their actions). The game is won when the quest objectives are fulfilled.
 
+Basic Game Rules:
+
 [Zones](https://github.com/DidiCatman/Team_Z/wiki/Zones)
 
 [Line of sight](https://github.com/DidiCatman/Team_Z/wiki/Line-Of-Sight)
