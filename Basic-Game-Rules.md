@@ -6,7 +6,7 @@
 
 [Noise](https://github.com/DidiCatman/Team_Z/wiki/Noise)
 
-[Experience, danger level, and skills](https://github.com/DidiCatman/Team_Z/wiki/Experience, danger level, and skills)
+[Experience, danger level, and skills](https://github.com/DidiCatman/Team_Z/wiki/Experience,-Danger-Level,-And-Skills)
 
 [Inventory](https://github.com/DidiCatman/Team_Z/wiki/Inventory)
 
