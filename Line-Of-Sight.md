@@ -1,1 +1,1 @@
-Line of sight
+On street the actors can see in a straight line until their view is disturbed by reaching a wall or a corner. Inside a building the actors can see only into the next zone that shares an opening with their own.
