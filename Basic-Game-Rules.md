@@ -1,5 +1,7 @@
 The Game is played in game rounds.  
 All rounds have a player phase (Each player can spend 3 actions) followed by a zombies phase (zombies get activated and spend their actions).  
+Every Round starts with the next player.  
+Players have 3 Health.  
 The game is won when the quest objectives are fulfilled.
 
 **Basic Game Rules:**
