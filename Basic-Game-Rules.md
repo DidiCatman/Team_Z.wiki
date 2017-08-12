@@ -3,6 +3,7 @@ All rounds have a player phase (Each player can spend 3 actions) followed by a z
 Every Round starts with the next player.  
 Players have 3 Health.  
 The game is won when the quest objectives are fulfilled.
+The game is lost when all heros (in some scenarios one hero) are dead.
 
 **Basic Game Rules:**
 
