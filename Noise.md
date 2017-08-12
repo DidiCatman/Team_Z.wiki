@@ -1,1 +1,1 @@
-Noise
+Some action can produce a noise. Zombies move to the zone with the most noise when they dont see a hero.
