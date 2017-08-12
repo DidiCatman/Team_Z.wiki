@@ -1,2 +1,2 @@
-Player can spend 1 action to either move, attack, search, trade or open a door (openingchance depends on weapon, leads to a zombie spawn inside the building).  
+Player can spend 1 action to either move, attack, search, trade or open a door (chance to open depends on weapon, leads to a zombie spawn inside the building).  
 Player phase is finished when every hero has ended his turn.
